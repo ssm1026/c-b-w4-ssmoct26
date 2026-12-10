@@ -10,3 +10,7 @@ List<Artifact> artifacts = new List<Artifact>
 
 
 // TODO: Bruk Select til tre ulike projeksjoner.
+
+artifacts.Select(a => a.Name).ToList().ForEach(n => Console.WriteLine($"Name: {n}"));
+artifacts.Select(a => a.Risk).ToList().ForEach(r => Console.WriteLine($"Risk: {r}"));
+artifacts.Select(a => $"{a.Name} ({a.Origin})").ToList().ForEach(Console.WriteLine);
