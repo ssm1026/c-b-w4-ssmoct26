@@ -10,4 +10,9 @@ public class Artifact
         Origin = origin;
         Risk = risk;
     }
+    public override string ToString()
+    {
+        return $"Name: {Name}, Origin: {Origin}, Risk: {Risk}";
+    }
 }
+
